@@ -1,7 +1,7 @@
 # 進捗
 - [アニマルカジノ](https://github.com/dat19/sotsusei/wiki/%E3%82%A2%E3%83%8B%E3%83%9E%E3%83%AB%E3%82%AB%E3%82%B8%E3%83%8E-TODO)
 - [Flying in the sky](https://github.com/dat19/sotsusei/wiki/Flying-in-the-sky-TODO)
-- [Toy Wars](https://github.com/dat19/sotsusei/wiki/ToyWars-TODO)
+- [Toy Wars](https://github.com/dat19/sotsusei/wiki/%E4%BC%9A%E7%A4%BE%E3%81%A7%E3%81%8A%E3%82%82%E3%81%A1%E3%82%83%E3%83%80%E3%83%B3%E3%82%B8%E3%83%A7%E3%83%B3-TODO)
 - [ノベルの進捗の記録](https://github.com/dat19/sotsusei/wiki/%E3%83%8E%E3%83%99%E3%83%AB%E3%81%AE%E9%80%B2%E6%8D%97%E3%81%AE%E8%A8%98%E9%8C%B2)
 
 ---
