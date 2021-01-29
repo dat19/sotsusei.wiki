@@ -1,5 +1,5 @@
 # MUST
-完了
+- [ ] 容量削減。不要なアセットの削除、画像サイズの縮小
 
 # SHOULD
 - [ ] Player Settingsに作品名とアイコン画像を設定。設定手順は[こちら](https://github.com/dat19/sotsusei/blob/master/README.md#%E5%AE%9F%E8%A1%8C%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E5%90%8D%E3%81%A8%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%A2%E3%82%A4%E3%82%B3%E3%83%B3%E3%81%AE%E8%A8%AD%E5%AE%9A)
